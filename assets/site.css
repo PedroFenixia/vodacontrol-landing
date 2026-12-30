@@ -2073,6 +2073,12 @@
   }
   @media (max-width: 560px) {
     .container { padding: 0 20px; }
+    nav.top .row { gap: 8px; }
+    .nav-cta .btn { padding-inline: 12px; }
+    .cta-grid { grid-template-columns: minmax(0, 1fr); }
+    .cta-reserva { padding: 20px; }
+    .cta-reserva .btn { white-space: normal; text-align: center; padding-inline: 12px; }
+    .cta-reserva .btn svg { flex-shrink: 0; }
     .hero-bullets { grid-template-columns: 1fr; }
     .footer-top { grid-template-columns: 1fr; }
     .num-cell { padding: 24px 18px; min-width: 0; }
