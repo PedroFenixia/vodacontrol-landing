@@ -99,7 +99,8 @@
 }
   </script>
 <!-- Analítica sin cookies (Umami · stats.fenixia.tech) -->
-<script defer src="https://stats.fenixia.tech/s.js" data-website-id="ca98b152-bd21-46c8-9674-a1511d43dba0" data-domains="vodacontrol.com,www.vodacontrol.com"></script>
+<script defer src="https://stats.fenixia.tech/s.js" data-website-id="ca98b152-bd21-46c8-9674-a1511d43dba0" data-domains="vodacontrol.com,www.vodacontrol.com" data-performance="true"></script>
+<script defer src="https://stats.fenixia.tech/recorder.js" data-website-id="ca98b152-bd21-46c8-9674-a1511d43dba0"></script>
 <script>(function(){function t(n,d){if(window.umami){window.umami.track(n,d)}}var P=location.pathname;
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a){return}var h=a.getAttribute('href')||'',p={pagina:P};if(/^tel:/i.test(h)){t('telefono',p)}else if(/^mailto:/i.test(h)){t('email',p)}else if(/wa\.me|whatsapp\.com/i.test(h)){t('whatsapp',p)}else if(/calendly\.com|#cta|#contact/i.test(h)){p.texto=(a.textContent||'').trim().slice(0,40);t('cta_demo',p)}else if(/^https?:/i.test(h)&&a.hostname!==location.hostname){p.destino=a.hostname;t('enlace_externo',p)}},true);
 document.addEventListener('submit',function(e){t('formulario',{pagina:P,form:e.target.id||''})},true);
