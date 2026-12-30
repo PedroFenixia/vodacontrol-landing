@@ -109,6 +109,12 @@ var t0=Date.now();[30,60,120,300].forEach(function(s){setTimeout(function(){if(d
 document.addEventListener('play',function(e){var v=e.target;if(v.tagName==='VIDEO'&&!v.dataset.p){v.dataset.p=1;t('video_play',{pagina:P,video:(v.currentSrc||'').split('/').pop()})}},true);
 document.addEventListener('ended',function(e){var v=e.target;if(v.tagName==='VIDEO')t('video_fin',{pagina:P,video:(v.currentSrc||'').split('/').pop()})},true);
 })();</script>
+<style>
+.vdc-contacto{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:18px;font-size:15px;font-weight:600}
+.vdc-contacto a{color:inherit}
+a[href="tel:+34865456258"],a[href="https://wa.me/34865456258"],a[href^="mailto:"]{white-space:nowrap;text-decoration:none!important}
+.vdc-contacto a:hover{opacity:.85}
+</style>
 </head>
 <body>
 <nav class="top">
@@ -224,6 +230,7 @@ document.addEventListener('ended',function(e){var v=e.target;if(v.tagName==='VID
     <h2 class="section-title" style="margin-left:auto;margin-right:auto;">Mira tu propia conciliación en 30 minutos.</h2>
     <p class="section-lede" style="margin:0 auto 28px;">Desde 499 € al mes, sin IVA. Y si el primer mes no quedas satisfecho, te devolvemos la cuota.</p>
     <a href="https://calendly.com/vodacontrol/demo" target="_blank" rel="noopener" class="btn btn-primary btn-lg">Reservar demo</a>
+    <div class="vdc-contacto"><a href="tel:+34865456258">Llamar al 865 456 258</a><a href="https://wa.me/34865456258" aria-label="WhatsApp al 865 456 258">WhatsApp</a></div>
   </div>
 </section>
 </main>
@@ -257,6 +264,8 @@ document.addEventListener('ended',function(e){var v=e.target;if(v.tagName==='VID
         <ul>
           <li><a href="https://fenixia.tech" target="_blank" rel="noopener">FENIX IA</a></li>
           <li><a href="/#cta">Contacto</a></li>
+          <li><a href="tel:+34865456258">Llamar al 865 456 258</a></li>
+          <li><a href="https://wa.me/34865456258" aria-label="WhatsApp al 865 456 258">WhatsApp</a></li>
           <li><a href="https://portal.vodacontrol.com">Acceder</a></li>
         </ul>
       </div>

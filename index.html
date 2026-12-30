@@ -131,6 +131,12 @@ var t0=Date.now();[30,60,120,300].forEach(function(s){setTimeout(function(){if(d
 document.addEventListener('play',function(e){var v=e.target;if(v.tagName==='VIDEO'&&!v.dataset.p){v.dataset.p=1;t('video_play',{pagina:P,video:(v.currentSrc||'').split('/').pop()})}},true);
 document.addEventListener('ended',function(e){var v=e.target;if(v.tagName==='VIDEO')t('video_fin',{pagina:P,video:(v.currentSrc||'').split('/').pop()})},true);
 })();</script>
+<style>
+.vdc-contacto{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:18px;font-size:15px;font-weight:600}
+.vdc-contacto a{color:inherit}
+a[href="tel:+34865456258"],a[href="https://wa.me/34865456258"],a[href^="mailto:"]{white-space:nowrap;text-decoration:none!important}
+.vdc-contacto a:hover{opacity:.85}
+</style>
 </head>
 <body data-theme="light" data-hero="info">
 
@@ -714,7 +720,8 @@ document.addEventListener('ended',function(e){var v=e.target;if(v.tagName==='VID
           Reservar demo de 30 minutos
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
         </a>
-        <p class="small" style="margin-top:16px;">¿Prefieres que te escribamos? <a href="mailto:contacto@vodacontrol.com?subject=Demo%20VodaControl" style="color:rgba(255,255,255,.85); text-decoration: underline;">contacto@vodacontrol.com</a>. La reserva se gestiona con Calendly; más información en la <a href="/privacidad.html" style="color:rgba(255,255,255,.7); text-decoration: underline;">política de privacidad</a>.</p>
+        <div class="vdc-contacto"><a href="tel:+34865456258">Llamar al 865 456 258</a><a href="https://wa.me/34865456258" aria-label="WhatsApp al 865 456 258">WhatsApp</a></div>
+        <p class="small" style="margin-top:16px;">También puedes escribirnos a <a href="mailto:contacto@vodacontrol.com?subject=Demo%20VodaControl" style="color:rgba(255,255,255,.85);">contacto@vodacontrol.com</a>. La reserva se gestiona con Calendly; más información en la <a href="/privacidad.html" style="color:rgba(255,255,255,.7); text-decoration: underline;">política de privacidad</a>.</p>
       </div>
     </div>
   </div>
@@ -750,6 +757,8 @@ document.addEventListener('ended',function(e){var v=e.target;if(v.tagName==='VID
         <ul>
           <li><a href="https://fenixia.tech" target="_blank" rel="noopener">FENIX IA</a></li>
           <li><a href="#cta">Contacto</a></li>
+          <li><a href="tel:+34865456258">Llamar al 865 456 258</a></li>
+          <li><a href="https://wa.me/34865456258" aria-label="WhatsApp al 865 456 258">WhatsApp</a></li>
           <li><a href="https://portal.vodacontrol.com">Acceder</a></li>
         </ul>
       </div>
