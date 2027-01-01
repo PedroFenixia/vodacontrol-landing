@@ -2177,3 +2177,4 @@ h1.hero-title .h1-kw { display:block; font-size: clamp(15px, 1.35vw, 19px); line
 .facts b { display:block; font-size:30px; letter-spacing:-0.03em; margin-bottom:6px; } .facts span { font-size:14.5px; color:var(--ink-3); line-height:1.45; }
 @media (max-width:760px) { .clients .grid, .facts { grid-template-columns:1fr; } }
 .client .since { margin-top:14px; padding-top:14px; border-top:1px solid var(--line); font-size:14.5px; } .client .since b { color:var(--ink); }
+@media (max-width: 920px) { .ledger-head { display:block; } .ledger-tabs { display:inline-flex; flex-wrap:wrap; margin-top:24px; max-width:100%; } }
